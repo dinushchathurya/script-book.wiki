@@ -1,1 +1,1 @@
-Welcome to the script-book wiki!
+Welcome to the **script-book** wiki!
